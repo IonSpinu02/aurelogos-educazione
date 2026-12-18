@@ -299,8 +299,9 @@
   .timeline {
     position: relative;
     display: grid;
-    grid-template-columns: 1fr 1.54fr 1.07fr;
-    margin: 5.4rem 0 4.8rem;
+    grid-template-columns: .9fr 1.48fr 1fr;
+    align-items: start;
+    margin: 4.7rem 0 3.5rem;
   }
   .timeline::before {
     content: "";
@@ -310,23 +311,35 @@
     background: linear-gradient(90deg, #b2894c, #ffe3a6 35%, var(--metal) 70%, transparent);
     transform-origin: left;
   }
-  .timeline > div { position: relative; padding-top: 2.15rem; }
-  .timeline > div:not(:last-child) { padding-right: 3.2rem; }
+  .timeline > div { position: relative; padding-top: 1.85rem; }
+  .timeline > div:not(:last-child) { padding-right: 2.6rem; }
   .timeline > div::before {
     content: "";
     position: absolute;
-    top: -.42rem;
-    width: .96rem;
-    height: .96rem;
-    rotate: 45deg;
-    background: var(--foil);
-    box-shadow: 0 0 0 .35rem #1b1812, 0 0 1.5rem #e5b56780;
+    top: -.32rem;
+    width: .7rem;
+    height: .7rem;
+    border-radius: 50%;
+    background: var(--metal);
+    box-shadow: 0 0 0 .28rem #16130f;
   }
-  .timeline dt { color: var(--metal); font-size: 3.65rem; }
+  .timeline dt { color: var(--metal); font-size: 3.35rem; }
   .timeline > div:nth-child(2) dt { color: #ffe0a0; }
-  .timeline dd { margin-top: .9rem; font-size: 1.77rem; }
-  .method { font-size: 1.87rem; max-width: 62rem; text-wrap: balance; }
-  .caution { margin-top: 1.5rem; }
+  .timeline dd { margin-top: .85rem; font-size: 1.72rem; }
+  .pair p + p { margin-top: 1.35rem; }
+  .pair span {
+    display: block;
+    font: 400 2.55rem/1.08 var(--display);
+    letter-spacing: -.03em;
+    margin-bottom: .28rem;
+  }
+  .method {
+    max-width: none;
+    font-size: 2.02rem;
+    padding-top: 1.65rem;
+    border-top: 1px solid var(--rule);
+  }
+  .caution { margin-top: 1.15rem; }
 
   .closing { text-align: center; --light: 50% 105%; }
   .closing h2 { font-size: 5.1rem; max-width: 70rem; margin-inline: auto; }
@@ -396,7 +409,8 @@
     .trust h2 { font-size: 4.7rem; }
     .timeline { grid-template-columns: 1fr 1.3fr 1fr; }
     .timeline > div:not(:last-child) { padding-right: 1.9rem; }
-    .timeline dt { font-size: 2.65rem; }
+    .timeline dt { font-size: 2.45rem; }
+    .pair span { font-size: 1.85rem; }
     .path li { padding-inline: .9rem; }
     .path span { font-size: 2.12rem; }
     .pages { opacity: .38; }
@@ -580,7 +594,7 @@
       <p class="lead">Due classi parallele di quarta o quinta liceo. Stesso brano, stesso tempo.</p>
       <dl class="timeline">
         <div><dt>Prima:</dt><dd>Scelta dell’edizione e prova iniziale comune.</dd></div>
-        <div><dt>14 giorni:</dt><dd>Classe A, didattica consueta. Classe B, AureLogos Educazione guidata dal docente.</dd></div>
+        <div><dt>14 giorni:</dt><dd class="pair"><p><span>Classe A,</span> didattica consueta.</p><p><span>Classe B,</span> AureLogos Educazione guidata dal docente.</p></dd></div>
         <div><dt>Dopo:</dt><dd>Nuovo brano, prova individuale senza aiuti digitali.</dd></div>
       </dl>
       <p class="method">Si valutano comprensione, citazioni, argomentazione. Elaborati anonimizzati, criteri condivisi dai docenti.</p>
