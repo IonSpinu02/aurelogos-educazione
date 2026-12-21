@@ -108,8 +108,14 @@
   }
   h1 { font-size: 4.94rem; line-height: 1.06; }
   h1 span { display: block; }
-  .identity { font-size: 1.5rem; margin-top: 2.45rem; }
-  .identity span { display: block; color: var(--metal); font: 400 2.02rem/1.32 var(--display); }
+  .brand {
+    color: var(--metal);
+    font: 400 5.7rem/1.02 var(--display);
+    letter-spacing: -.034em;
+    margin: 0 0 1.05rem;
+  }
+  .cover h1 { font-size: 4.35rem; }
+  .identity { font-size: 1.5rem; margin-top: 1.7rem; }
   .credits { margin-top: 2.5rem; font-size: 1.39rem; line-height: 1.52; }
   .credits::before, .reading .lead::before, .tutor .lead::before {
     content: "";
@@ -382,6 +388,8 @@
     }
     .cover .wrap { place-self: end center; width: 88vw; margin: 0 0 4vh; transform-origin: bottom center; }
     h1 span { display: inline; }
+    .brand { font-size: 4.6rem; }
+    .cover h1 { font-size: 3.5rem; }
     .identity, .credits { margin-top: 1.8rem; }
     .credits::before { display: none; }
     .cover .pages { opacity: .25; }
@@ -443,9 +451,10 @@
     }
     h1 span:nth-child(2), .reading h2 span + span { animation-delay: .21s; }
     h1 span:nth-child(3) { animation-delay: .36s; }
-    .identity, .credits, .lead, .choice, .rail > p, .extract, figcaption, .method, .caution, .maker {
+    .brand, .identity, .credits, .lead, .choice, .rail > p, .extract, figcaption, .method, .caution, .maker {
       animation: rise .64s var(--ease) var(--start, .27s) backwards;
     }
+    .brand { --start: .04s; }
     .identity { --start: .54s; }
     .credits { --start: .76s; }
     .credits::before, .reading .lead::before, .tutor .lead::before {
@@ -504,8 +513,9 @@
       </div>
     </div>
     <div class="wrap">
+      <p class="brand">AureLogos Educazione</p>
       <h1 id="cover-title"><span>E se potessimo</span> <span>fare una domanda</span> <span>a Pirandello?</span></h1>
-      <p class="identity"><span>AureLogos Educazione.</span> Proposta di sperimentazione didattica.</p>
+      <p class="identity">Proposta di sperimentazione didattica.</p>
       <div class="credits">
         <p>Istituto Massimiliano Massimo, Roma, 21 dicembre 2026</p>
         <p>Prof. Francesco Profumo</p>
